@@ -4,7 +4,7 @@ Title: Socket Programming
 
 # Build
 
-**The specifications restrict usage to Windows.**
+**The requirements restrict usage to Windows.**
 
 ```
 gcc client.c -o client.exe -lws2_32
