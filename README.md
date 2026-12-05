@@ -7,9 +7,9 @@ Title: Socket Programming
 **The requirements restrict usage to Windows.**
 
 ```
-gcc client.c -o FirstClient.exe -lws2_32
-gcc client.c -o SecondClient.exe -lws2_32
-gcc server.c -o Server.exe -lws2_32
+gcc src/FirstClient.c -o FirstClient.exe -lws2_32
+gcc src/FirstClient.c -o SecondClient.exe -lws2_32
+gcc src/FirstClient.c -o Server.exe -lws2_32
 ```
 
 # Usage
