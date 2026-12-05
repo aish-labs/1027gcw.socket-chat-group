@@ -1,2 +1,6 @@
 # Linux
 .clangd
+
+FirstClient.exe
+SecondClient.exe
+Server.exe
